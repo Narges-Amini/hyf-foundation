@@ -18,8 +18,8 @@ function coord(event) {
   return (x, y);
 }
 getDiv.addEventListener("mouseenter", (coord) => {
-  getDiv.textContent = coord();
+  getDiv.textContent = coord;
 });
-getDiv.addEventListener("mouseleave", () => {
-  getDiv.textContent = "";
+getDiv.addEventListener("mouseleave", (coord) => {
+  getDiv.textContent = coord;
 });
